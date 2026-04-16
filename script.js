@@ -93,7 +93,7 @@ const animateOnScroll = () => {
   });
 
   document.querySelectorAll(
-    '.service-card, .provider-card, .patient-card, .stat, .feature-content, .feature-image'
+    '.service-card, .provider-card, .patient-card, .stat'
   ).forEach(el => {
     el.classList.add('animate-target');
     observer.observe(el);
